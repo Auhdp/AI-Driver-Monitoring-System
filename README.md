@@ -1,2 +1,31 @@
-# AI-Driver-Monitoring-System
-Hệ thống HMI tích hợp AI giám sát trạng thái tài xế là dự án tốt nghiệp nhằm nâng cao an toàn giao thông. Dự án ứng dụng YOLOv8 &amp; MediaPipe để phát hiện hành vi buồn ngủ và mất tập trung của người lái theo thời gian thực, đồng bộ giữa Server AI với Qt/QML và  ESP32 để đưa ra các cảnh báo  bằng âm thanh, hình ảnh và can thiệp tức thời.
+# AI-Integrated HMI System for Driver Monitoring 🚗👁️
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Qt](https://img.shields.io/badge/Qt-6.x-green)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-AI-yellow)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-Vision-orange)
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-red)
+
+## 📌 Overview
+A real-time, closed-loop Driver Monitoring System (DMS) designed to prevent traffic accidents. This project uses Computer Vision to detect driver drowsiness and distraction, synchronizing the AI inferences with a Qt-based HMI dashboard and an ESP32 microcontroller for immediate visual, voice, and physical hardware alerts.
+
+## ✨ Key Features
+* **Drowsiness Detection:** Analyzes Eye Aspect Ratio (EAR) to detect sleepiness.
+* **Distraction Detection:** Monitors Head Pose (Pitch, Yaw, Roll) to identify if the driver is not looking at the road.
+* **Object Detection:** Fine-tuned YOLOv8 model to detect phone usage, eating/drinking, and seatbelt status.
+* **Smart HMI Dashboard:** Built with Qt/QML to simulate a car's instrument cluster (Speed, RPM, Fuel) and display real-time AI status.
+* **Hardware Intervention:** Communicates with an ESP32 via UART to trigger a buzzer and a steering wheel vibration motor (Servo).
+
+## 🛠️ Tech Stack
+* **AI & Vision:** Python, OpenCV, Ultralytics YOLOv8, Google MediaPipe.
+* **UI/UX (HMI):** C++, Qt Framework, QML, QtTextToSpeech.
+* **Hardware:** ESP32, Servo Motor, Buzzer.
+* **Communication:** TCP/IP Socket (Localhost), Serial (UART).
+
+## 🚀 Quick Start
+
+### 1. Run the AI Server (Python)
+```bash
+cd AI_Server
+pip install -r requirements.txt
+python main_ai_server.py
